@@ -1,7 +1,7 @@
 repos:
   # Ruff: linter + formatter
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.15.15
+    rev: v0.17.8
     hooks:
       - id: ruff
         args: [--fix, --exit-non-zero-on-fix]
@@ -9,7 +9,7 @@ repos:
 
   # ty: fast type checker
   - repo: https://github.com/allganize/ty-pre-commit
-    rev: v0.0.40
+    rev: v0.0.115
     hooks:
       - id: ty-check
         name: ty check
@@ -29,7 +29,7 @@ repos:
 
   # uv-lock: keeps uv.lock in sync when pyproject.toml changes
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.11.17
+    rev: 0.14.0
     hooks:
       - id: uv-lock
 
